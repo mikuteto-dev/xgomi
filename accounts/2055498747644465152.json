@@ -10,11 +10,13 @@
   "severity": "medium",
   "evidence": [
     {
-      "url": "https://x.com/trendtech33566/status/2090205346723996043"
+      "url": "https://x.com/trendtech33566/status/2090205346723996043",
+      "unavailable_since": "2026-12-23"
     }
   ],
   "note": "海外のバズったgithubrepoを紹介してインプ稼ぎ",
   "status": "listed",
   "added_at": "2026-08-20",
-  "updated_at": "2026-08-20"
+  "updated_at": "2026-08-20",
+  "last_checked_at": "2026-12-23"
 }
