@@ -10,14 +10,17 @@
   "severity": "medium",
   "evidence": [
     {
-      "url": "https://x.com/cosmos_hzokujin/status/2085680888247976295"
+      "url": "https://x.com/cosmos_hzokujin/status/2085680888247976295",
+      "unavailable_since": "2026-12-24"
     },
     {
-      "url": "https://x.com/cosmos_hzokujin/status/2089607244342260123"
+      "url": "https://x.com/cosmos_hzokujin/status/2089607244342260123",
+      "unavailable_since": "2026-12-24"
     }
   ],
   "note": "よくある情報商材、AI驚き屋",
   "status": "listed",
   "added_at": "2026-08-20",
-  "updated_at": "2026-08-20"
+  "updated_at": "2026-08-20",
+  "last_checked_at": "2026-12-24"
 }
